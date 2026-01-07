@@ -1,0 +1,77 @@
+.chat{
+    background-color: rgb(238, 228, 234);
+    border-radius: 16px;
+    width: 90%;
+    margin-left: 60px;
+    
+   
+
+}
+.msg{
+    color: rgb(178, 114, 239);
+    background-color: rgb(255, 255, 255);
+    border-radius: 16px;
+    align-content: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+   
+    width: 98%;
+    margin-left: 10px;
+    text-align: left;
+    text-decoration: wavy;
+    
+    
+}
+body{
+    margin-left: 20px;
+    background-color: #ffffff;
+}
+
+.newchatbox{
+    align-content: center;
+    background-color: bisque;
+    
+}
+.AT{
+    margin-left: 10px;
+}
+.ON{
+    margin-left: 10px;
+}
+.from{
+     margin-left: 6px;
+     text-align: center;
+     
+     
+}
+.to{
+     margin-left: 10px;
+}
+.heading{
+    color: rgb(212, 144, 155);
+    text-align: center;
+}
+
+.btn{
+    text-align: center;
+}
+.note{
+    text-align: center;
+}
+
+ .grow-button {
+   
+    color: white;
+    border-radius: 3px;
+    margin-left: 10px;
+    padding: 8px 16px;
+    border: none;
+    transition: transform 0.2s ease-in-out;
+  }
+
+  .grow-button:hover {
+    transform: scale(1.1); /* Increases size by 10% */
+  }
+
+   
+
+  

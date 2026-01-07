@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>chats</title>
+</head>
+<body>
+    <h1 class="heading">ALL NOTES</h1>
+    <div class="note">
+    <form method="GET" action="/chats/new" >
+        <button>New Note</button>
+    </form>
+    </div>
+    
+   
+    
+        <%for(let chat of chats ){%>
+        <div class="chat">
+        <p class="from" 
+        style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; margin-top: 30px;">
+            <u></u><%=chat.from%></p>
+
+
+        <div class="msg"> 
+         <p ><pre style="font-family: Verdana, Geneva, Tahoma, sans-serif;margin-left: 10px;"><%=chat.msg%></pre></p>
+         
+        </div>
+       
+       
+        <p class="AT"><u>At</u>:<%= chat.created_at.toString().split(" ")[4]%></p>
+        <p class="ON"><u>On</u>:<%= chat.created_at.toString().split(" ").slice(0,4).join()%></p><br/>
+        <form method="GET" action="/chats/<%=chat._id%>/edit">
+            <button  class="grow-button"  style="background-color: rgb(120, 222, 171);font-size: 10px;" >edit</button>
+        </form><br/>
+         <form method="POST" action="/chats/<%=chat._id%>?_method=DELETE">
+            <button   class="grow-button" style="   background-color: #df6e62; font-size: 10px; ;" 
+            onclick="alert('YOU WANT TO DELETE THE Note')">delete</button>
+            
+        </form>
+       
+         <hr/>
+    </div>
+   <% }%>
+    
+</body>
+</html>

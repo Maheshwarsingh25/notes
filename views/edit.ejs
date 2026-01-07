@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>edit</title>
+   <style>
+    
+   </style>
+   
+</head>
+<body>
+    <h1 class="h1"> Edit Note</h1>
+
+    <p  >Edit your note:<%=chat._id%></p>
+    <p>This note is submitted at:<b><%= chat.created_at.toString().split(" ")[4]%></b>
+         on: <b><%= chat.created_at.toString().split(" ").slice(0,4).join()%></b></p>
+   <form method="POST" action="/chats/<%=chat._id%>?_method=PUT">
+    <textarea name="newMsg" cols="50" rows="10"><%=chat.msg%></textarea><br/>
+    <button>edit</button>
+   </form>
+   
+
+</body>
+</html>
